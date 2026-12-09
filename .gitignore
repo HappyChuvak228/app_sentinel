@@ -26,6 +26,22 @@ share/python-wheels/
 *.egg
 MANIFEST
 
+#Project
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+backend/appmonitor.db
+.env
+backend/.env
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+
 # PyInstaller
 #  Usually these files are written by a python script from a template
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
